@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1780370767 source:d:\dikha\belajar\belajar lagi\c++\00_project toko dikha galuh\main.cpp
+	<iostream>
+	<string>
+	<fstream>
+	<sstream>
+	<vector>
+	<cmath>
+	<stdexcept>
+	<iomanip>
+	<cctype>
+
